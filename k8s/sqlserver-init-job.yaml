@@ -1,0 +1,55 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: sqlserver-init
+spec:
+  backoffLimit: 5
+  template:
+    spec:
+      restartPolicy: OnFailure
+      initContainers:
+        - name: wait-for-sql
+          image: mcr.microsoft.com/mssql-tools
+          command:
+            - /bin/bash
+            - -c
+            - |
+              SQLCMD=/opt/mssql-tools18/bin/sqlcmd
+              if [ ! -f "$SQLCMD" ]; then SQLCMD=/opt/mssql-tools/bin/sqlcmd; fi
+              echo "Waiting for SQL Server..."
+              for i in $(seq 1 60); do
+                "$SQLCMD" -S sqlserver -U sa -P "$MSSQL_SA_PASSWORD" -C -Q "SELECT 1" && echo "SQL ready" && exit 0
+                sleep 2
+              done
+              echo "SQL not ready in time" && exit 1
+          env:
+            - name: MSSQL_SA_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: mssql-secret
+                  key: MSSQL_SA_PASSWORD
+      containers:
+        - name: sql-init
+          image: mcr.microsoft.com/mssql-tools
+          command:
+            - /bin/bash
+            - -c
+            - |
+              SQLCMD=/opt/mssql-tools18/bin/sqlcmd
+              if [ ! -f "$SQLCMD" ]; then SQLCMD=/opt/mssql-tools/bin/sqlcmd; fi
+              "$SQLCMD" -S sqlserver -U sa -P "$MSSQL_SA_PASSWORD" -C -i /scripts/01_primary.sql
+              "$SQLCMD" -S sqlserver -U sa -P "$MSSQL_SA_PASSWORD" -C -i /scripts/02_replica.sql
+              echo "SQL init complete"
+          env:
+            - name: MSSQL_SA_PASSWORD
+              valueFrom:
+                secretKeyRef:
+                  name: mssql-secret
+                  key: MSSQL_SA_PASSWORD
+          volumeMounts:
+            - name: sql-scripts
+              mountPath: /scripts
+      volumes:
+        - name: sql-scripts
+          configMap:
+            name: sql-scripts

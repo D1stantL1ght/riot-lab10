@@ -1,0 +1,20 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: riot-server-bad
+  labels:
+    app: riot-server-bad
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: riot-server-bad
+  template:
+    metadata:
+      labels:
+        app: riot-server-bad
+    spec:
+      containers:
+        - name: server
+          image: lab9-server:99.99
+          imagePullPolicy: IfNotPresent

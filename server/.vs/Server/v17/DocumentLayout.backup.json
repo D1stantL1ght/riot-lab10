@@ -1,0 +1,493 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:server.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\cluster\\leaderelection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:cluster\\leaderelection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\cluster\\cluster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:cluster\\cluster.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\cluster\\clusterhost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:cluster\\clusterhost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\cluster\\clusterlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:cluster\\clusterlogger.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\cluster\\heartbeatmonitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:cluster\\heartbeatmonitor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\requesthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:requesthandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\cluster\\consensus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:cluster\\consensus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\cluster\\clusternode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:cluster\\clusternode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\cluster\\nodestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:cluster\\nodestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:server.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\pubsub\\pubsubhost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:pubsub\\pubsubhost.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\pubsub\\subscriberbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:pubsub\\subscriberbase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\pubsub\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:pubsub\\event.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\buissnesslogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:buissnesslogic.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\pubsub\\isubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:pubsub\\isubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\pubsub\\broker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:pubsub\\broker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\pubsub\\subscribers\\deliveryservicesubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:pubsub\\subscribers\\deliveryservicesubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\pubsub\\subscribers\\loggersubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:pubsub\\subscribers\\loggersubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\pubsub\\subscribers\\analyticssubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:pubsub\\subscribers\\analyticssubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\pubsub\\publisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:pubsub\\publisher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\pubsub\\subscribers\\stockservicesubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:pubsub\\subscribers\\stockservicesubscriber.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\replicator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:replicator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\dbnode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:dbnode.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|d:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0440\u0438\u043E\u0442\\lab 8\\server\\eventlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{303FB77F-74F1-40DD-8123-76B8308F8B76}|Server.csproj|solutionrelative:eventlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Dockerfile",
+              "RelativeDocumentMoniker": "Dockerfile",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Dockerfile",
+              "RelativeToolTip": "Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-12-04T06:59:11.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClusterLogger.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Cluster\\ClusterLogger.cs",
+              "RelativeDocumentMoniker": "Cluster\\ClusterLogger.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Cluster\\ClusterLogger.cs",
+              "RelativeToolTip": "Cluster\\ClusterLogger.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T12:57:29.298Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ClusterHost.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Cluster\\ClusterHost.cs",
+              "RelativeDocumentMoniker": "Cluster\\ClusterHost.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Cluster\\ClusterHost.cs",
+              "RelativeToolTip": "Cluster\\ClusterHost.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T12:58:57.371Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LeaderElection.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Cluster\\LeaderElection.cs",
+              "RelativeDocumentMoniker": "Cluster\\LeaderElection.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Cluster\\LeaderElection.cs",
+              "RelativeToolTip": "Cluster\\LeaderElection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAcAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T12:57:43.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "HeartbeatMonitor.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Cluster\\HeartbeatMonitor.cs",
+              "RelativeDocumentMoniker": "Cluster\\HeartbeatMonitor.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Cluster\\HeartbeatMonitor.cs",
+              "RelativeToolTip": "Cluster\\HeartbeatMonitor.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T12:58:01.563Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RequestHandler.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\RequestHandler.cs",
+              "RelativeDocumentMoniker": "RequestHandler.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\RequestHandler.cs",
+              "RelativeToolTip": "RequestHandler.cs",
+              "ViewState": "AgIAAEEBAAAAAAAAAAAgwFMBAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-04T18:00:49.052Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Consensus.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Cluster\\Consensus.cs",
+              "RelativeDocumentMoniker": "Cluster\\Consensus.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Cluster\\Consensus.cs",
+              "RelativeToolTip": "Cluster\\Consensus.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAIAwwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T12:58:15.494Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ClusterNode.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Cluster\\ClusterNode.cs",
+              "RelativeDocumentMoniker": "Cluster\\ClusterNode.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Cluster\\ClusterNode.cs",
+              "RelativeToolTip": "Cluster\\ClusterNode.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwA0AAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T12:57:15.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "NodeStatus.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Cluster\\NodeStatus.cs",
+              "RelativeDocumentMoniker": "Cluster\\NodeStatus.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Cluster\\NodeStatus.cs",
+              "RelativeToolTip": "Cluster\\NodeStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T12:56:25.421Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Server.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Server.cs",
+              "RelativeDocumentMoniker": "Server.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Server.cs",
+              "RelativeToolTip": "Server.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAwwFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-04T18:00:30.401Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Db.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Db.cs",
+              "RelativeDocumentMoniker": "Db.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Db.cs",
+              "RelativeToolTip": "Db.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-22T14:59:38.074Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowBkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-04T17:53:54.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Cluster.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Cluster\\Cluster.cs",
+              "RelativeDocumentMoniker": "Cluster\\Cluster.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Cluster\\Cluster.cs",
+              "RelativeToolTip": "Cluster\\Cluster.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAMwC4AAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-23T12:58:32.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Server.csproj",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Server.csproj",
+              "RelativeDocumentMoniker": "Server.csproj",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Server.csproj",
+              "RelativeToolTip": "Server.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-04T06:41:45.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ISubscriber.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\ISubscriber.cs",
+              "RelativeDocumentMoniker": "PubSub\\ISubscriber.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\ISubscriber.cs",
+              "RelativeToolTip": "PubSub\\ISubscriber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T07:00:40.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BuissnessLogic.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\BuissnessLogic.cs",
+              "RelativeDocumentMoniker": "BuissnessLogic.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\BuissnessLogic.cs",
+              "RelativeToolTip": "BuissnessLogic.cs",
+              "ViewState": "AgIAADcDAAAAAAAAAAAkwJ4DAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-04T18:01:11.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SubscriberBase.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\SubscriberBase.cs",
+              "RelativeDocumentMoniker": "PubSub\\SubscriberBase.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\SubscriberBase.cs",
+              "RelativeToolTip": "PubSub\\SubscriberBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T07:01:04.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PubSubHost.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\PubSubHost.cs",
+              "RelativeDocumentMoniker": "PubSub\\PubSubHost.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\PubSubHost.cs",
+              "RelativeToolTip": "PubSub\\PubSubHost.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAwC0AAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T07:04:37.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Event.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\Event.cs",
+              "RelativeDocumentMoniker": "PubSub\\Event.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\Event.cs",
+              "RelativeToolTip": "PubSub\\Event.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T07:00:20.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Broker.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\Broker.cs",
+              "RelativeDocumentMoniker": "PubSub\\Broker.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\Broker.cs",
+              "RelativeToolTip": "PubSub\\Broker.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwGkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T07:01:32.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "DeliveryServiceSubscriber.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\Subscribers\\DeliveryServiceSubscriber.cs",
+              "RelativeDocumentMoniker": "PubSub\\Subscribers\\DeliveryServiceSubscriber.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\Subscribers\\DeliveryServiceSubscriber.cs",
+              "RelativeToolTip": "PubSub\\Subscribers\\DeliveryServiceSubscriber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T07:03:40.924Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "LoggerSubscriber.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\Subscribers\\LoggerSubscriber.cs",
+              "RelativeDocumentMoniker": "PubSub\\Subscribers\\LoggerSubscriber.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\Subscribers\\LoggerSubscriber.cs",
+              "RelativeToolTip": "PubSub\\Subscribers\\LoggerSubscriber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAABcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T07:02:35.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AnalyticsSubscriber.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\Subscribers\\AnalyticsSubscriber.cs",
+              "RelativeDocumentMoniker": "PubSub\\Subscribers\\AnalyticsSubscriber.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\Subscribers\\AnalyticsSubscriber.cs",
+              "RelativeToolTip": "PubSub\\Subscribers\\AnalyticsSubscriber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T07:04:12.349Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Publisher.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\Publisher.cs",
+              "RelativeDocumentMoniker": "PubSub\\Publisher.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\Publisher.cs",
+              "RelativeToolTip": "PubSub\\Publisher.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAwwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T07:02:01.598Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "StockServiceSubscriber.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\Subscribers\\StockServiceSubscriber.cs",
+              "RelativeDocumentMoniker": "PubSub\\Subscribers\\StockServiceSubscriber.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\PubSub\\Subscribers\\StockServiceSubscriber.cs",
+              "RelativeToolTip": "PubSub\\Subscribers\\StockServiceSubscriber.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-13T07:03:18.52Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Replicator.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Replicator.cs",
+              "RelativeDocumentMoniker": "Replicator.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\Replicator.cs",
+              "RelativeToolTip": "Replicator.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAlwIEAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T11:22:00.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "DbNode.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\DbNode.cs",
+              "RelativeDocumentMoniker": "DbNode.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\DbNode.cs",
+              "RelativeToolTip": "DbNode.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA5wAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T11:21:24.412Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EventLog.cs",
+              "DocumentMoniker": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\EventLog.cs",
+              "RelativeDocumentMoniker": "EventLog.cs",
+              "ToolTip": "D:\\coding\\univ\\\u043B\u0430\u0431\u044B (\u043E\u043F\u0430\u0441\u043D\u043E \u0434\u043B\u044F \u0436\u0438\u0437\u043D\u0438)\\7 \u0441\u0435\u043C\\\u0420\u0438\u041E\u0422\\lab 8\\server\\EventLog.cs",
+              "RelativeToolTip": "EventLog.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAA8wCYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-11T07:12:31.996Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 51,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 51,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

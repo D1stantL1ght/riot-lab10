@@ -1,0 +1,105 @@
+version: '3.8'
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: lab9-sqlserver
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=${MSSQL_SA_PASSWORD}
+      - MSSQL_PID=Developer
+    ports:
+      - "1435:1433"
+    volumes:
+      - mssql_data_lab9:/var/opt/mssql
+    networks:
+      - app-network-lab9
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/mssql-tools18/bin/sqlcmd -S localhost -U sa -P \"$$MSSQL_SA_PASSWORD\" -C -Q 'SELECT 1' || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 15
+      start_period: 30s
+
+  sql-init:
+    image: mcr.microsoft.com/mssql-tools
+    container_name: lab9-sql-init
+    depends_on:
+      sqlserver:
+        condition: service_healthy
+    volumes:
+      - ./sql:/scripts:ro
+    networks:
+      - app-network-lab9
+    entrypoint: /bin/bash
+    command: >
+      -c "
+      SQLCMD=/opt/mssql-tools18/bin/sqlcmd;
+      if [ ! -f \"$$SQLCMD\" ]; then SQLCMD=/opt/mssql-tools/bin/sqlcmd; fi;
+      if [ ! -f \"$$SQLCMD\" ]; then echo 'sqlcmd not found!'; exit 1; fi;
+      \"$$SQLCMD\" -S sqlserver -U sa -P \"$$MSSQL_SA_PASSWORD\" -C -i /scripts/01_primary.sql &&
+      \"$$SQLCMD\" -S sqlserver -U sa -P \"$$MSSQL_SA_PASSWORD\" -C -i /scripts/02_replica.sql &&
+      echo 'SQL init complete'
+      "
+    environment:
+      - MSSQL_SA_PASSWORD=${MSSQL_SA_PASSWORD}
+    restart: "no"
+
+  server:
+    build:
+      context: .
+      dockerfile: server/Dockerfile
+    image: lab9-server:1.0
+    container_name: lab9-server
+    depends_on:
+      sql-init:
+        condition: service_completed_successfully
+    environment:
+      - ConnectionStrings__Primary=Server=sqlserver,1433;Database=RIOT;User Id=sa;Password=${MSSQL_SA_PASSWORD};TrustServerCertificate=True;
+      - ConnectionStrings__Replica=Server=sqlserver,1433;Database=RIOT_REPLICA;User Id=sa;Password=${MSSQL_SA_PASSWORD};TrustServerCertificate=True;
+      - SERVER_PORT=8888
+      - APP_MODE=docker-compose
+    ports:
+      - "8889:8888"
+    networks:
+      - app-network-lab9
+
+  client:
+    build:
+      context: .
+      dockerfile: client/Dockerfile
+    image: lab9-client:1.0
+    container_name: lab9-client
+    depends_on:
+      - server
+    environment:
+      - SERVER_HOST=server
+      - SERVER_PORT=8888
+    networks:
+      - app-network-lab9
+    stdin_open: true
+    tty: true
+
+  tests:
+    build:
+      context: .
+      dockerfile: tests/Dockerfile
+    container_name: lab9-tests
+    depends_on:
+      - server
+    environment:
+      - ConnectionStrings__Primary=Server=sqlserver,1433;Database=RIOT;User Id=sa;Password=${MSSQL_SA_PASSWORD};TrustServerCertificate=True;
+      - ConnectionStrings__Replica=Server=sqlserver,1433;Database=RIOT_REPLICA;User Id=sa;Password=${MSSQL_SA_PASSWORD};TrustServerCertificate=True;
+      - SERVER_HOST=server
+      - SERVER_PORT=8888
+    networks:
+      - app-network-lab9
+    profiles:
+      - tests
+
+networks:
+  app-network-lab9:
+    driver: bridge
+
+volumes:
+  mssql_data_lab9:

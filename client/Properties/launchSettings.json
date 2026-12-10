@@ -1,0 +1,25 @@
+{
+  "profiles": {
+    "Client (Kubernetes)": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "SERVER_HOST": "127.0.0.1",
+        "SERVER_PORT": "8890"
+      }
+    },
+    "Client (Docker Compose)": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "SERVER_HOST": "127.0.0.1",
+        "SERVER_PORT": "8889"
+      }
+    },
+    "Client (Local)": {
+      "commandName": "Project",
+      "environmentVariables": {
+        "SERVER_HOST": "127.0.0.1",
+        "SERVER_PORT": "8888"
+      }
+    }
+  }
+}

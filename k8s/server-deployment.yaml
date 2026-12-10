@@ -1,0 +1,39 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: riot-server-cicd
+  labels:
+    app: riot-server-cicd
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: riot-server-cicd
+  template:
+    metadata:
+      labels:
+        app: riot-server-cicd
+    spec:
+      containers:
+        - name: server
+          image: lab10-server:1.0
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8888
+          env:
+            - name: SERVER_PORT
+              value: "8888"
+            - name: ConnectionStrings__Primary
+              value: "Server=sqlserver,1433;Database=RIOT;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;"
+            - name: ConnectionStrings__Replica
+              value: "Server=sqlserver,1433;Database=RIOT_REPLICA;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;"
+            - name: APP_MODE
+              valueFrom:
+                configMapKeyRef:
+                  name: riot-config
+                  key: APP_MODE
+          readinessProbe:
+            tcpSocket:
+              port: 8888
+            initialDelaySeconds: 5
+            periodSeconds: 10

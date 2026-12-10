@@ -1,0 +1,7 @@
+.env
+k8s/secret.yaml
+bin/
+obj/
+**/bin/
+**/obj/
+load-report.txt
