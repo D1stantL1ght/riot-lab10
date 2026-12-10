@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME    = "lab10-server"
+        IMAGE_NAME     = "lab10-server"
         K8S_DEPLOYMENT = "riot-server-cicd"
         K8S_CONTAINER  = "server"
     }
@@ -14,32 +14,21 @@ pipeline {
                 bat 'git log -1 --oneline'
             }
         }
-
         stage('Restore') {
-            steps {
-                bat 'dotnet restore tests/tests.csproj'
-            }
+            steps { bat 'dotnet restore tests/tests.csproj' }
         }
-
         stage('Build') {
-            steps {
-                bat 'dotnet build tests/tests.csproj --configuration Release --no-restore'
-            }
+            steps { bat 'dotnet build tests/tests.csproj --configuration Release --no-restore' }
         }
-
         stage('Test') {
-            steps {
-                bat 'dotnet test tests/tests.csproj --configuration Release --no-build --logger "trx"'
-            }
+            steps { bat 'dotnet test tests/tests.csproj --configuration Release --no-build --logger "trx"' }
         }
-
         stage('Package') {
             steps {
                 bat "docker build -t ${IMAGE_NAME}:${env.BUILD_NUMBER} -f server/Dockerfile ."
                 bat "docker images ${IMAGE_NAME}"
             }
         }
-
         stage('Deploy') {
             steps {
                 bat "docker save ${IMAGE_NAME}:${env.BUILD_NUMBER} | docker exec -i desktop-control-plane ctr -n k8s.io images import -"
