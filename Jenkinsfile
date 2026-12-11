@@ -26,13 +26,22 @@ pipeline {
         }
         stage('Test') {
             steps {
-                // Передаем строку подключения для тестов, чтобы они работали через localhost:1435
+                // 1. Запускаем port-forward в фоне (Jenkins сам пробросит порт из кластера)
+                bat '''
+                    start /B kubectl port-forward service/sqlserver 1435:1433 > nul 2>&1
+                    timeout /t 5 /nobreak > nul
+                '''
+                
+                // 2. Запускаем тесты с жестко заданной строкой подключения через порт 1435
                 withEnv([
-                    'ConnectionStrings__Primary=Server=localhost,1435;Database=RIOT;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;',
-                    'ConnectionStrings__Replica=Server=localhost,1435;Database=RIOT_REPLICA;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;'
+                    'ConnectionStrings__Primary=Server=127.0.0.1,1435;Database=RIOT;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;',
+                    'ConnectionStrings__Replica=Server=127.0.0.1,1435;Database=RIOT_REPLICA;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;'
                 ]) {
                     bat 'dotnet test tests/tests.csproj --configuration Release --no-build --logger "trx"'
                 }
+                
+                // 3. Убиваем фоновый процесс port-forward, чтобы не висел
+                bat 'taskkill /F /IM kubectl.exe > nul 2>&1 || exit 0'
             }
         }
         stage('Package') {
