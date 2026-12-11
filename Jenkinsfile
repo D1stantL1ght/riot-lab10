@@ -24,19 +24,23 @@ pipeline {
                 bat 'dotnet build tests/tests.csproj --configuration Release --no-restore' 
             }
         }
-                 stage('Test') {
+                        stage('Test') {
             steps {
                 bat 'start /B kubectl port-forward service/sqlserver 1435:1433 > nul 2>&1'
                 
-                bat 'powershell -Command "Start-Sleep -Seconds 5"'
+                bat 'start /B dotnet run --project server/Server.csproj --configuration Release > server.log 2>&1'
+                
+                bat 'powershell -Command "Start-Sleep -Seconds 8"'
                 
                 withEnv([
                     'ConnectionStrings__Primary=Server=127.0.0.1,1435;Database=RIOT;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;',
-                    'ConnectionStrings__Replica=Server=127.0.0.1,1435;Database=RIOT_REPLICA;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;'
+                    'ConnectionStrings__Replica=Server=127.0.0.1,1435;Database=RIOT_REPLICA;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;',
+                    'SERVER_PORT=8890'
                 ]) {
                     bat 'dotnet test tests/tests.csproj --configuration Release --no-build --logger "trx"'
                 }
                 
+                bat 'taskkill /F /IM dotnet.exe > nul 2>&1 || exit 0'
                 bat 'taskkill /F /IM kubectl.exe > nul 2>&1 || exit 0'
             }
         }
