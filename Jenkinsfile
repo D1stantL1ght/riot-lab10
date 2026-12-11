@@ -15,13 +15,25 @@ pipeline {
             }
         }
         stage('Restore') {
-            steps { bat 'dotnet restore tests/tests.csproj' }
+            steps { 
+                bat 'dotnet restore tests/tests.csproj' 
+            }
         }
         stage('Build') {
-            steps { bat 'dotnet build tests/tests.csproj --configuration Release --no-restore' }
+            steps { 
+                bat 'dotnet build tests/tests.csproj --configuration Release --no-restore' 
+            }
         }
         stage('Test') {
-            steps { bat 'dotnet test tests/tests.csproj --configuration Release --no-build --logger "trx"' }
+            steps {
+                // Передаем строку подключения для тестов, чтобы они работали через localhost:1435
+                withEnv([
+                    'ConnectionStrings__Primary=Server=localhost,1435;Database=RIOT;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;',
+                    'ConnectionStrings__Replica=Server=localhost,1435;Database=RIOT_REPLICA;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;'
+                ]) {
+                    bat 'dotnet test tests/tests.csproj --configuration Release --no-build --logger "trx"'
+                }
+            }
         }
         stage('Package') {
             steps {
@@ -31,9 +43,13 @@ pipeline {
         }
         stage('Deploy') {
             steps {
+                // Загружаем образ в kind (Docker Desktop)
                 bat "docker save ${IMAGE_NAME}:${env.BUILD_NUMBER} | docker exec -i desktop-control-plane ctr -n k8s.io images import -"
+                // Обновляем Deployment
                 bat "kubectl set image deployment/${K8S_DEPLOYMENT} ${K8S_CONTAINER}=${IMAGE_NAME}:${env.BUILD_NUMBER}"
+                // Ждём завершения обновления
                 bat "kubectl rollout status deployment/${K8S_DEPLOYMENT} --timeout=120s"
+                // Проверяем статус
                 bat "kubectl get pods -l app=${K8S_DEPLOYMENT}"
             }
         }
