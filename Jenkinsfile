@@ -5,6 +5,9 @@ pipeline {
         IMAGE_NAME     = "lab10-server"
         K8S_DEPLOYMENT = "riot-server-cicd"
         K8S_CONTAINER  = "server"
+        
+        DB_CONN_PRIMARY = "Server=127.0.0.1,1435;Database=RIOT;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;"
+        DB_CONN_REPLICA = "Server=127.0.0.1,1435;Database=RIOT_REPLICA;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;"
     }
 
     stages {
@@ -15,20 +18,16 @@ pipeline {
             }
         }
         stage('Restore') {
-            steps { 
-                bat 'dotnet restore tests/tests.csproj' 
-            }
+            steps { bat 'dotnet restore tests/tests.csproj' }
         }
         stage('Build') {
-            steps { 
-                bat 'dotnet build tests/tests.csproj --configuration Release --no-restore' 
-            }
+            steps { bat 'dotnet build tests/tests.csproj --configuration Release --no-restore' }
         }
-                      stage('Test') {
+        stage('Test') {
             steps {
                 bat 'start /B kubectl port-forward service/sqlserver 1435:1433 > nul 2>&1'
                 
-                bat 'start /B cmd /c "set SERVER_PORT=8890 && dotnet run --project server/Server.csproj --configuration Release > server.log 2>&1"'
+                bat 'start /B cmd /c "set SERVER_PORT=8890 && set ConnectionStrings__Primary=%DB_CONN_PRIMARY% && set ConnectionStrings__Replica=%DB_CONN_REPLICA% && dotnet run --project server/Server.csproj --configuration Release > server.log 2>&1"'
                 
                 bat 'powershell -Command "Start-Sleep -Seconds 8"'
                 
@@ -36,13 +35,7 @@ pipeline {
                 bat 'type server.log || echo No server log'
                 bat 'echo ------------------'
                 
-                withEnv([
-                    'ConnectionStrings__Primary=Server=127.0.0.1,1435;Database=RIOT;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;',
-                    'ConnectionStrings__Replica=Server=127.0.0.1,1435;Database=RIOT_REPLICA;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;',
-                    'SERVER_PORT=8890'
-                ]) {
-                    bat 'dotnet test tests/tests.csproj --configuration Release --no-build --logger "trx"'
-                }
+                bat 'dotnet test tests/tests.csproj --configuration Release --no-build --logger "trx"'
                 
                 bat 'taskkill /F /IM dotnet.exe > nul 2>&1 || exit 0'
                 bat 'taskkill /F /IM kubectl.exe > nul 2>&1 || exit 0'
