@@ -24,11 +24,11 @@ pipeline {
                 bat 'dotnet build tests/tests.csproj --configuration Release --no-restore' 
             }
         }
-                 stage('Test') {
+                       stage('Test') {
             steps {
                 bat 'start /B kubectl port-forward service/sqlserver 1435:1433 > nul 2>&1'
                 
-                bat 'start /B dotnet run --project server/Server.csproj --configuration Release > server.log 2>&1'
+                bat 'start /B dotnet run --project server/Server.csproj --configuration Release --urls "http://localhost:8890" > server.log 2>&1'
                 
                 bat 'powershell -Command "Start-Sleep -Seconds 8"'
                 
