@@ -24,13 +24,17 @@ pipeline {
                 bat 'dotnet build tests/tests.csproj --configuration Release --no-restore' 
             }
         }
-                        stage('Test') {
+                 stage('Test') {
             steps {
                 bat 'start /B kubectl port-forward service/sqlserver 1435:1433 > nul 2>&1'
                 
                 bat 'start /B dotnet run --project server/Server.csproj --configuration Release > server.log 2>&1'
                 
                 bat 'powershell -Command "Start-Sleep -Seconds 8"'
+                
+                bat 'echo --- SERVER LOG ---'
+                bat 'type server.log || echo No server log'
+                bat 'echo ------------------'
                 
                 withEnv([
                     'ConnectionStrings__Primary=Server=127.0.0.1,1435;Database=RIOT;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;',
