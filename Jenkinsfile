@@ -6,8 +6,10 @@ pipeline {
         K8S_DEPLOYMENT = "riot-server-cicd"
         K8S_CONTAINER  = "server"
         
-        DB_CONN_PRIMARY = "Server=127.0.0.1,1435;Database=RIOT;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;"
-        DB_CONN_REPLICA = "Server=127.0.0.1,1435;Database=RIOT_REPLICA;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;"
+        // Объявляем строки подключения на уровне всего пайплайна
+        ConnectionStrings__Primary = "Server=127.0.0.1,1435;Database=RIOT;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;"
+        ConnectionStrings__Replica = "Server=127.0.0.1,1435;Database=RIOT_REPLICA;User Id=sa;Password=Signa_L1S_PaSS;TrustServerCertificate=True;"
+        SERVER_PORT = "8890"
     }
 
     stages {
@@ -25,18 +27,24 @@ pipeline {
         }
         stage('Test') {
             steps {
+                // 1. Запускаем port-forward для SQL
                 bat 'start /B kubectl port-forward service/sqlserver 1435:1433 > nul 2>&1'
                 
-                bat 'start /B cmd /c "set SERVER_PORT=8890 && set ConnectionStrings__Primary=%DB_CONN_PRIMARY% && set ConnectionStrings__Replica=%DB_CONN_REPLICA% && dotnet run --project server/Server.csproj --configuration Release > server.log 2>&1"'
+                // 2. Запускаем сервер. Переменные окружения Jenkins автоматически передаст в дочерний процесс
+                bat 'start /B dotnet run --project server/Server.csproj --configuration Release > server.log 2>&1'
                 
+                // 3. Ждем 8 секунд
                 bat 'powershell -Command "Start-Sleep -Seconds 8"'
                 
+                // 4. Выводим лог сервера
                 bat 'echo --- SERVER LOG ---'
                 bat 'type server.log || echo No server log'
                 bat 'echo ------------------'
                 
+                // 5. Запускаем тесты
                 bat 'dotnet test tests/tests.csproj --configuration Release --no-build --logger "trx"'
                 
+                // 6. Убиваем фоновые процессы
                 bat 'taskkill /F /IM dotnet.exe > nul 2>&1 || exit 0'
                 bat 'taskkill /F /IM kubectl.exe > nul 2>&1 || exit 0'
             }
